@@ -41,7 +41,7 @@ Productor o DJ que manda demos **sin manager**, con al menos un track terminado 
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/demo-a-sello>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/demo-a-sello>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

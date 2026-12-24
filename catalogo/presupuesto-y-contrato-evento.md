@@ -41,7 +41,7 @@ DJ móvil y de eventos que cierra condiciones por su cuenta, sin manager ni agen
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/presupuesto-y-contrato-evento>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/presupuesto-y-contrato-evento>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

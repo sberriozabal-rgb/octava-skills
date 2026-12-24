@@ -44,7 +44,7 @@ escriben a mano, una vez a la semana.
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/kit-de-operacion>. Si el enlace
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/kit-de-operacion>. Si el enlace
 aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del
 producto.
 

@@ -1,11 +1,11 @@
 {
   "name": "octava-abiertas",
-  "version": "1.0.1",
-  "description": "Skills abiertas de hostelería: checklist de apertura, cambio y cierre de turno con responsable, momento y criterio de hecho, más el parte de incidencias.",
+  "version": "1.1.0",
+  "description": "Dos skills gratuitas: notas sueltas a resumen de una página, y checklist de apertura, cambio y cierre de turno para hostelería.",
   "author": {
     "name": "Sergio Berriozábal Serrano"
   },
-  "license": "Propietaria: uso permitido, redistribución prohibida. Ver LICENSE.txt de cada skill.",
+  "license": "Uso libre con atribución; prohibida la reventa. Ver LICENSE.txt de cada skill.",
   "keywords": [
     "hosteleria",
     "restaurante",
@@ -13,6 +13,8 @@
     "turno",
     "apertura",
     "cierre",
-    "claude-skills"
+    "claude-skills",
+    "resumen",
+    "notas"
   ]
 }

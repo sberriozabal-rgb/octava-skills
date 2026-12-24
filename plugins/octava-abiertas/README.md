@@ -1,7 +1,8 @@
 # octava-abiertas
 
-Plugin con las skills abiertas del catálogo de Sergio Berriozábal Serrano. Hoy contiene una:
+Plugin con las skills abiertas del catálogo de Sergio Berriozábal Serrano. Contiene dos, gratuitas:
 
+- **notas-a-resumen** — apuntes sueltos a una página con puntos clave, pendientes y dudas.
 - **apertura-cierre-turno** — checklists de apertura, cambio de turno y cierre de un local de
   hostelería, con responsable por puesto, momento exacto y criterio de «hecho», y el parte de
   incidencias que los acompaña.
