@@ -4,7 +4,7 @@
 
 > Te digo qué tracks te van a fallar en el próximo bolo, y en qué orden arreglarlos.
 
-**Precio:** 19 € · en CABINA CORE 39 € · en CABINA COMPLETA 59 €
+**Precio:** 7 € · en CABINA CORE 14 € · en CABINA COMPLETA 19 €
 
 ## Qué hace
 

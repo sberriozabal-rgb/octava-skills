@@ -4,7 +4,7 @@
 
 > Artículos, perfiles y discursos con oficio de escritor y método de periodista: cada dato con su fuente o con su marca.
 
-**Precio:** 19 €
+**Precio:** 7 €
 
 ## Qué hace
 

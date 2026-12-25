@@ -23,12 +23,12 @@ Para quien ya usa Claude y quiere sacarle más, sin depender de un sector.
 
 | Producto | Qué hace | Precio |
 |---|---|---|
-| [FÁBRICA DE SKILLS](catalogo/fabrica-de-skills.md) | De una tarea que repites a una skill instalable y revisada: crear, afinar el disparo, auditar, localizar y empaquetar. | 49 € · [comprar](https://sberriozabal.gumroad.com/l/fabrica-de-skills) |
-| [PROMPT CREATOR SB](catalogo/prompt-creator.md) | Prompts que otra persona puede ejecutar sin ti delante, con nota sobre 20, lista de lo que falta y ficha de versión. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/prompt-creator) |
-| [PROJECT MAKER MAGIC](catalogo/project-maker-magic.md) | De la idea al proyecto montado: entrevista, mercado con fuentes, carpetas, plan de cero a cien, identidad y entregables. | 39 € · [comprar](https://sberriozabal.gumroad.com/l/project-maker-magic) |
-| [Informe ejecutivo verificado](catalogo/informe-ejecutivo-verificado.md) | Tablero de decisión, documento con la evidencia y lámina: cada cifra con su fuente, y los huecos dichos antes de que pregunten. | 29 € · [comprar](https://sberriozabal.gumroad.com/l/informe-ejecutivo-verificado) |
-| [Escritura de autor, verificada](catalogo/escritura-verificada.md) | Artículos, perfiles y discursos con oficio de escritor y método de periodista: cada dato con su fuente o con su marca. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/escritura-verificada) |
-| [De PDF a audiolibro](catalogo/pdf-a-audiolibro.md) | Tu libro en audiolibro con voz humana: guion de grabación, máster por capítulo, lista de correcciones y ficha de publicación. | 29 € · [comprar](https://sberriozabal.gumroad.com/l/pdf-a-audiolibro) |
+| [FÁBRICA DE SKILLS](catalogo/fabrica-de-skills.md) | De una tarea que repites a una skill instalable y revisada: crear, afinar el disparo, auditar, localizar y empaquetar. | 17 € · [comprar](https://sberriozabal.gumroad.com/l/fabrica-de-skills) |
+| [PROMPT CREATOR SB](catalogo/prompt-creator.md) | Prompts que otra persona puede ejecutar sin ti delante, con nota sobre 20, lista de lo que falta y ficha de versión. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/prompt-creator) |
+| [PROJECT MAKER MAGIC](catalogo/project-maker-magic.md) | De la idea al proyecto montado: entrevista, mercado con fuentes, carpetas, plan de cero a cien, identidad y entregables. | 17 € · [comprar](https://sberriozabal.gumroad.com/l/project-maker-magic) |
+| [Informe ejecutivo verificado](catalogo/informe-ejecutivo-verificado.md) | Tablero de decisión, documento con la evidencia y lámina: cada cifra con su fuente, y los huecos dichos antes de que pregunten. | 9 € · [comprar](https://sberriozabal.gumroad.com/l/informe-ejecutivo-verificado) |
+| [Escritura de autor, verificada](catalogo/escritura-verificada.md) | Artículos, perfiles y discursos con oficio de escritor y método de periodista: cada dato con su fuente o con su marca. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/escritura-verificada) |
+| [De PDF a audiolibro](catalogo/pdf-a-audiolibro.md) | Tu libro en audiolibro con voz humana: guion de grabación, máster por capítulo, lista de correcciones y ficha de publicación. | 9 € · [comprar](https://sberriozabal.gumroad.com/l/pdf-a-audiolibro) |
 
 ## Hostelería · empieza por tus números
 
@@ -39,7 +39,7 @@ no-show. Lo que se compra es el Excel de doce hojas para meter los tuyos.
 
 | Producto | Qué hace | Precio |
 |---|---|---|
-| [Kit de operación](catalogo/kit-de-operacion.md) | Escribes los números de tu semana y el tablero te dice qué está en banda, qué vigilar y cuánto vale en pesos un punto de prime cost en tu casa. | 29 € · [comprar](https://sberriozabal.gumroad.com/l/kit-de-operacion) |
+| [Kit de operación](catalogo/kit-de-operacion.md) | Escribes los números de tu semana y el tablero te dice qué está en banda, qué vigilar y cuánto vale en pesos un punto de prime cost en tu casa. | 9 € · [comprar](https://sberriozabal.gumroad.com/l/kit-de-operacion) |
 
 ## Hostelería · control del local
 
@@ -47,11 +47,11 @@ Cuatro skills que trabajan con tus propios archivos. Sueltas o las cuatro juntas
 
 | Producto | Qué hace | Precio |
 |---|---|---|
-| [CONTROL DEL LOCAL](catalogo/pack-control-local.md) | Inventario, caja, reservas y bodega: cuatro cuentas que casi nadie hace en frío, con la cifra en tu moneda y qué comprobar primero. | 49 € · [comprar](https://sberriozabal.gumroad.com/l/pack-control-local) |
-| [Inventario y mermas](catalogo/inventario-y-mermas.md) | El género que salió del almacén y no pasó por una venta: cuánto vale, en qué familia está y qué comprobar primero. | 24 € · [comprar](https://sberriozabal.gumroad.com/l/inventario-y-mermas) |
-| [Cierre de caja y descuadres](catalogo/cierre-caja-descuadres.md) | De dónde sale el descuadre: por cajero, turno y día, y por las puertas por las que sale dinero sin que la caja descuadre. | 24 € · [comprar](https://sberriozabal.gumroad.com/l/cierre-caja-descuadres) |
-| [Control de no-shows](catalogo/control-no-shows.md) | Cuánto te cuestan las mesas que no se presentan, qué protocolo aguanta tu local y los mensajes ya escritos. | 24 € · [comprar](https://sberriozabal.gumroad.com/l/control-no-shows) |
-| [Carta de vinos y rotación de bodega](catalogo/carta-vinos-rotacion.md) | A cuánto vender cada botella y cada copa, y cuánto dinero tienes parado en referencias que nadie pide. | 24 € · [comprar](https://sberriozabal.gumroad.com/l/carta-vinos-rotacion) |
+| [CONTROL DEL LOCAL](catalogo/pack-control-local.md) | Inventario, caja, reservas y bodega: cuatro cuentas que casi nadie hace en frío, con la cifra en tu moneda y qué comprobar primero. | 17 € · [comprar](https://sberriozabal.gumroad.com/l/pack-control-local) |
+| [Inventario y mermas](catalogo/inventario-y-mermas.md) | El género que salió del almacén y no pasó por una venta: cuánto vale, en qué familia está y qué comprobar primero. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/inventario-y-mermas) |
+| [Cierre de caja y descuadres](catalogo/cierre-caja-descuadres.md) | De dónde sale el descuadre: por cajero, turno y día, y por las puertas por las que sale dinero sin que la caja descuadre. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/cierre-caja-descuadres) |
+| [Control de no-shows](catalogo/control-no-shows.md) | Cuánto te cuestan las mesas que no se presentan, qué protocolo aguanta tu local y los mensajes ya escritos. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/control-no-shows) |
+| [Carta de vinos y rotación de bodega](catalogo/carta-vinos-rotacion.md) | A cuánto vender cada botella y cada copa, y cuánto dinero tienes parado en referencias que nadie pide. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/carta-vinos-rotacion) |
 
 ## Hostelería · instalación presencial
 
@@ -65,7 +65,7 @@ competencia y receta estándar).
 | [Apertura y cierre de turno](catalogo/apertura-cierre-turno.md) | El checklist que se ejecuta, no el que se firma sin mirar. | Gratis (skill abierta) · también dentro de la Instalación Esencial |
 | [Comparativa de proveedores](catalogo/comparativa-proveedores.md) | Te digo qué te ha subido de verdad, cuánto de eso se corrige solo con la temporada, y quién te lo tiene hoy más barato con el precio puesto en la misma unidad. | Instalación Esencial 2.500 € · Completa 4.900 € |
 | [Escandallo e ingeniería de menú](catalogo/escandallo-ingenieria-menu.md) | Tu merluza no cuesta lo que pone el albarán. Cuesta el doble, y está en tu carta. | Instalación Esencial 2.500 € · Completa 4.900 € |
-| [Productividad de personal por turno](catalogo/productividad-personal-turno.md) | Sabes en qué franjas pagas plantilla sin venta y en cuáles pierdes venta por falta de mano. | 29 € suelta · o en la Instalación Completa · [comprar](https://sberriozabal.gumroad.com/l/productividad-personal-turno) |
+| [Productividad de personal por turno](catalogo/productividad-personal-turno.md) | Sabes en qué franjas pagas plantilla sin venta y en cuáles pierdes venta por falta de mano. | 9 € suelta · o en la Instalación Completa · [comprar](https://sberriozabal.gumroad.com/l/productividad-personal-turno) |
 | [Receta estándar](catalogo/receta-estandar.md) | La receta de tu local, no una receta bonita: con la temperatura que exige la norma de tu país y el hueco marcado donde todavía no has pesado. | Instalación Completa 4.900 € · se entrega con el anexo de seguridad alimentaria firmado |
 | [Radar semanal de competencia](catalogo/reporte-inteligencia-competencia.md) | Cada lunes: cómo vas contra los seis de tu zona, qué hacen ellos que tú no, y tres cosas para esta semana. | Instalación Completa 4.900 € |
 | [Respuesta a reseñas](catalogo/respuesta-resenas.md) | Te digo si tus reseñas malas repiten siempre el mismo problema, y te dejo escritas las respuestas. | Instalación Completa 4.900 € |
@@ -77,30 +77,30 @@ exports de rekordbox o Serato; no tocan tu biblioteca.
 
 | Paquete | Contenido | Precio |
 |---|---|---|
-| **CABINA COMPLETA** | las seis | **59 €** · [comprar](https://sberriozabal.gumroad.com/l/cabina-completa) |
-| CABINA CORE | auditoría + parte de bolo + set por encargo | 39 € · [comprar](https://sberriozabal.gumroad.com/l/cabina-core) |
-| CABINA EVENTOS | peticiones a repertorio + presupuesto y contrato | 29 € · [comprar](https://sberriozabal.gumroad.com/l/cabina-eventos) |
-| Cualquiera suelta | una skill | 19 € |
+| **CABINA COMPLETA** | las seis | **19 €** · [comprar](https://sberriozabal.gumroad.com/l/cabina-completa) |
+| CABINA CORE | auditoría + parte de bolo + set por encargo | 14 € · [comprar](https://sberriozabal.gumroad.com/l/cabina-core) |
+| CABINA EVENTOS | peticiones a repertorio + presupuesto y contrato | 10 € · [comprar](https://sberriozabal.gumroad.com/l/cabina-eventos) |
+| Cualquiera suelta | una skill | 7 € |
 
 | Skill | Qué hace | Precio suelta |
 |---|---|---|
-| [Auditoría de biblioteca](catalogo/auditoria-de-biblioteca.md) | Te digo qué tracks te van a fallar en el próximo bolo, y en qué orden arreglarlos. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/auditoria-de-biblioteca) |
-| [Demo a sello](catalogo/demo-a-sello.md) | El canal que pide cada sello, la frase que lo distingue de los otros cien envíos, y la fecha correcta para que Beatport y Spotify lleguen a tiempo. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/demo-a-sello) |
-| [Peticiones a repertorio](catalogo/peticiones-a-repertorio.md) | Qué tengo, qué hay que comprar, qué está en una versión que no sirve y qué me han pedido que no ponga. Con el documento para el cliente ya escrito. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/peticiones-a-repertorio) |
-| [Parte de bolo](catalogo/postmortem-de-bolo.md) | Qué se cortó pronto, qué se sostuvo y dónde saltó el tempo. Con la hora exacta, no con lo que recuerdes. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/postmortem-de-bolo) |
-| [Presupuesto y contrato de evento](catalogo/presupuesto-y-contrato-evento.md) | Las seis cláusulas que se pagan cuando faltan, y el presupuesto desglosado para que negociar no sea bajar el margen. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/presupuesto-y-contrato-evento) |
-| [Set por encargo](catalogo/set-por-encargo.md) | Te cambian el slot a las siete de la tarde y a las ocho tienes el set reordenado, con el por qué de cada transición. | 19 € · [comprar](https://sberriozabal.gumroad.com/l/set-por-encargo) |
+| [Auditoría de biblioteca](catalogo/auditoria-de-biblioteca.md) | Te digo qué tracks te van a fallar en el próximo bolo, y en qué orden arreglarlos. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/auditoria-de-biblioteca) |
+| [Demo a sello](catalogo/demo-a-sello.md) | El canal que pide cada sello, la frase que lo distingue de los otros cien envíos, y la fecha correcta para que Beatport y Spotify lleguen a tiempo. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/demo-a-sello) |
+| [Peticiones a repertorio](catalogo/peticiones-a-repertorio.md) | Qué tengo, qué hay que comprar, qué está en una versión que no sirve y qué me han pedido que no ponga. Con el documento para el cliente ya escrito. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/peticiones-a-repertorio) |
+| [Parte de bolo](catalogo/postmortem-de-bolo.md) | Qué se cortó pronto, qué se sostuvo y dónde saltó el tempo. Con la hora exacta, no con lo que recuerdes. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/postmortem-de-bolo) |
+| [Presupuesto y contrato de evento](catalogo/presupuesto-y-contrato-evento.md) | Las seis cláusulas que se pagan cuando faltan, y el presupuesto desglosado para que negociar no sea bajar el margen. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/presupuesto-y-contrato-evento) |
+| [Set por encargo](catalogo/set-por-encargo.md) | Te cambian el slot a las siete de la tarde y a las ocho tienes el set reordenado, con el por qué de cada transición. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/set-por-encargo) |
 
 ## B2B · cualquier sector
 
 | Skill | Qué hace | Precio |
 |---|---|---|
-| [Plan de cobro de cartera vencida](catalogo/cobro-cartera-vencida.md) | A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga. | 39 € · [comprar](https://sberriozabal.gumroad.com/l/cobro-cartera-vencida) |
-| [Reporte semanal de inteligencia competitiva](catalogo/reporte-inteligencia.md) | Seis competidores, ocho métricas y tres acciones para esta semana. Con la cita y la fecha de cada cosa, para que puedas comprobarlo. | 24 € · [comprar](https://sberriozabal.gumroad.com/l/reporte-inteligencia) |
-| [Respaldo cifrado de proyecto de IA](catalogo/respaldo-proyecto-ia-cl.md) | Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada. | 19 € · PACK CONTEXTO 35 € con el compilador · [comprar](https://sberriozabal.gumroad.com/l/respaldo-proyecto-ia-cl) |
-| [Compilador de contexto de proyecto](catalogo/universal-compilador-contexto.md) | Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido. | 24 € · PACK CONTEXTO 35 € con el respaldo · [comprar](https://sberriozabal.gumroad.com/l/universal-compilador-contexto) |
+| [Plan de cobro de cartera vencida](catalogo/cobro-cartera-vencida.md) | A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga. | 9 € · [comprar](https://sberriozabal.gumroad.com/l/cobro-cartera-vencida) |
+| [Reporte semanal de inteligencia competitiva](catalogo/reporte-inteligencia.md) | Seis competidores, ocho métricas y tres acciones para esta semana. Con la cita y la fecha de cada cosa, para que puedas comprobarlo. | 7 € · [comprar](https://sberriozabal.gumroad.com/l/reporte-inteligencia) |
+| [Respaldo cifrado de proyecto de IA](catalogo/respaldo-proyecto-ia-cl.md) | Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada. | 7 € · PACK CONTEXTO 10 € con el compilador · [comprar](https://sberriozabal.gumroad.com/l/respaldo-proyecto-ia-cl) |
+| [Compilador de contexto de proyecto](catalogo/universal-compilador-contexto.md) | Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido. | 7 € · PACK CONTEXTO 10 € con el respaldo · [comprar](https://sberriozabal.gumroad.com/l/universal-compilador-contexto) |
 
-**PACK CONTEXTO 35 €** · [comprar](https://sberriozabal.gumroad.com/l/pack-contexto): respaldo + compilador, la misma cadena en dos mitades.
+**PACK CONTEXTO 10 €** · [comprar](https://sberriozabal.gumroad.com/l/pack-contexto): respaldo + compilador, la misma cadena en dos mitades.
 
 ## Cómo se compra
 

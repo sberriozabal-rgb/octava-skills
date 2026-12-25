@@ -8,21 +8,21 @@ body:
     attributes:
       label: Producto
       options:
-        - CABINA COMPLETA (6 skills) · 59 €
-        - CABINA CORE (auditoría + parte de bolo + set por encargo) · 39 €
-        - CABINA EVENTOS (peticiones + presupuesto y contrato) · 29 €
-        - Auditoría de biblioteca · 19 €
-        - Parte de bolo · 19 €
-        - Set por encargo · 19 €
-        - Peticiones a repertorio · 19 €
-        - Presupuesto y contrato de evento · 19 €
-        - Demo a sello · 19 €
-        - Plan de cobro de cartera vencida · 39 €
-        - Reporte semanal de inteligencia competitiva · 24 €
-        - PACK CONTEXTO (respaldo + compilador) · 35 €
-        - Respaldo cifrado de proyecto de IA · 19 €
-        - Compilador de contexto de proyecto · 24 €
-        - Productividad de personal por turno · 29 €
+        - CABINA COMPLETA (6 skills) · 19 €
+        - CABINA CORE (auditoría + parte de bolo + set por encargo) · 14 €
+        - CABINA EVENTOS (peticiones + presupuesto y contrato) · 10 €
+        - Auditoría de biblioteca · 7 €
+        - Parte de bolo · 7 €
+        - Set por encargo · 7 €
+        - Peticiones a repertorio · 7 €
+        - Presupuesto y contrato de evento · 7 €
+        - Demo a sello · 7 €
+        - Plan de cobro de cartera vencida · 9 €
+        - Reporte semanal de inteligencia competitiva · 7 €
+        - PACK CONTEXTO (respaldo + compilador) · 10 €
+        - Respaldo cifrado de proyecto de IA · 7 €
+        - Compilador de contexto de proyecto · 7 €
+        - Productividad de personal por turno · 9 €
     validations:
       required: true
   - type: dropdown

@@ -4,7 +4,7 @@
 
 > Tu libro en audiolibro con voz humana: guion de grabación, máster por capítulo, lista de correcciones y ficha de publicación.
 
-**Precio:** 29 €
+**Precio:** 9 €
 
 ## Qué hace
 

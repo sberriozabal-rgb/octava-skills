@@ -4,7 +4,7 @@
 
 > Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido.
 
-**Precio:** 24 € · PACK CONTEXTO 35 € con el respaldo
+**Precio:** 7 € · PACK CONTEXTO 10 € con el respaldo
 
 ## Qué hace
 
