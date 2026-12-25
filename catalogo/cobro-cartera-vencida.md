@@ -4,7 +4,7 @@
 
 > A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga.
 
-**Precio:** 79 €
+**Precio:** 39 €
 
 ## Qué hace
 
@@ -43,7 +43,7 @@ Empresa B2B con **10 o más facturas vencidas al mes**, que factura a otras empr
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/cobro-cartera-vencida>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/cobro-cartera-vencida>.
 
 ## Licencia
 

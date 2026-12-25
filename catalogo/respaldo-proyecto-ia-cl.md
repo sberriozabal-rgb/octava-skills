@@ -41,7 +41,7 @@ Quien administra un Proyecto de Claude con **contenido que le costaría rehacer*
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/respaldo-proyecto-ia-cl>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Respaldo%20cifrado%20de%20proyecto%20de%20IA.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
 
 ## Licencia
 

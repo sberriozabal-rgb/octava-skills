@@ -42,7 +42,7 @@ DJ móvil de bodas, corporativos y eventos privados que recibe listas de peticio
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/peticiones-a-repertorio>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Peticiones%20a%20repertorio.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
 
 ## Licencia
 

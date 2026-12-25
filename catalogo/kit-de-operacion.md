@@ -44,9 +44,7 @@ escriben a mano, una vez a la semana.
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/kit-de-operacion>. Si el enlace
-aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del
-producto.
+Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20el%20Kit%20de%20operaci%C3%B3n.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
 
 Si después quieres que te lo dejemos montado en tu local, con tu equipo, es la
 [Instalación Esencial](../README.md#hostelería--instalación-presencial).
