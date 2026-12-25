@@ -68,7 +68,7 @@ exports de rekordbox o Serato; no tocan tu biblioteca.
 
 | Skill | Qué hace | Precio |
 |---|---|---|
-| [Plan de cobro de cartera vencida](catalogo/cobro-cartera-vencida.md) | A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga. | 39 € · [comprar](https://sberriozabal.gumroad.com/l/cobro-cartera-vencida) |
+| [Plan de cobro de cartera vencida](catalogo/cobro-cartera-vencida.md) | A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga. | 9 € · [comprar](https://sberriozabal.gumroad.com/l/cobro-cartera-vencida) |
 | [Reporte semanal de inteligencia competitiva](catalogo/reporte-inteligencia.md) | Seis competidores, ocho métricas y tres acciones para esta semana. Con la cita y la fecha de cada cosa, para que puedas comprobarlo. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Reporte%20semanal%20de%20inteligencia%20competitiva.) |
 | [Respaldo cifrado de proyecto de IA](catalogo/respaldo-proyecto-ia-cl.md) | Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada. | 49 € · PACK CONTEXTO 89 € con el compilador · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Respaldo%20cifrado%20de%20proyecto%20de%20IA.) |
 | [Compilador de contexto de proyecto](catalogo/universal-compilador-contexto.md) | Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido. | 49 € · PACK CONTEXTO 89 € con el respaldo · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Compilador%20de%20contexto%20de%20proyecto.) |
