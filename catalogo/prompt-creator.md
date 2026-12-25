@@ -4,7 +4,7 @@
 
 > Prompts que otra persona puede ejecutar sin ti delante, con nota sobre 20, lista de lo que falta y ficha de versión.
 
-**Precio:** 49 €
+**Precio:** 19 €
 
 ## Qué hace
 

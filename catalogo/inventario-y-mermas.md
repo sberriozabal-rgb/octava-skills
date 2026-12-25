@@ -4,7 +4,7 @@
 
 > El género que salió del almacén y no pasó por una venta: cuánto vale, en qué familia está y qué comprobar primero.
 
-**Precio:** 49 €
+**Precio:** 24 €
 
 ## Qué hace
 

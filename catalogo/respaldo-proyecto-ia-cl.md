@@ -4,7 +4,7 @@
 
 > Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada.
 
-**Precio:** 49 € · PACK CONTEXTO 89 € con el compilador
+**Precio:** 19 € · PACK CONTEXTO 35 € con el compilador
 
 ## Qué hace
 

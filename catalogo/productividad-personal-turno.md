@@ -4,7 +4,7 @@
 
 > Sabes en qué franjas pagas plantilla sin venta y en cuáles pierdes venta por falta de mano.
 
-**Precio:** 199 € suelta · o en la Instalación Completa
+**Precio:** 29 € suelta · o en la Instalación Completa
 
 ## Qué hace
 

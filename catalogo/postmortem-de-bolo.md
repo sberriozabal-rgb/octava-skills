@@ -4,7 +4,7 @@
 
 > Qué se cortó pronto, qué se sostuvo y dónde saltó el tempo. Con la hora exacta, no con lo que recuerdes.
 
-**Precio:** 49 € · en CABINA CORE 149 € · en CABINA COMPLETA 249 €
+**Precio:** 19 € · en CABINA CORE 39 € · en CABINA COMPLETA 59 €
 
 ## Qué hace
 

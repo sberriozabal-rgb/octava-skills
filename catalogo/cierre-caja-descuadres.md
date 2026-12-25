@@ -4,7 +4,7 @@
 
 > De dónde sale el descuadre: por cajero, turno y día, y por las puertas por las que sale dinero sin que la caja descuadre.
 
-**Precio:** 49 €
+**Precio:** 24 €
 
 ## Qué hace
 

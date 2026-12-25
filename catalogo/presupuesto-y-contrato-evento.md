@@ -4,7 +4,7 @@
 
 > Las seis cláusulas que se pagan cuando faltan, y el presupuesto desglosado para que negociar no sea bajar el margen.
 
-**Precio:** 49 € · en CABINA EVENTOS 99 € · en CABINA COMPLETA 249 €
+**Precio:** 19 € · en CABINA EVENTOS 29 € · en CABINA COMPLETA 59 €
 
 ## Qué hace
 

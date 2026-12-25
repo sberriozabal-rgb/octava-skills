@@ -4,7 +4,7 @@
 
 > De la idea al proyecto montado: entrevista, mercado con fuentes, carpetas, plan de cero a cien, identidad y entregables.
 
-**Precio:** 99 €
+**Precio:** 39 €
 
 ## Qué hace
 

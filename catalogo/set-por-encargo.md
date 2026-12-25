@@ -4,7 +4,7 @@
 
 > Te cambian el slot a las siete de la tarde y a las ocho tienes el set reordenado, con el por qué de cada transición.
 
-**Precio:** 49 € · en CABINA CORE 149 € · en CABINA COMPLETA 249 €
+**Precio:** 19 € · en CABINA CORE 39 € · en CABINA COMPLETA 59 €
 
 ## Qué hace
 

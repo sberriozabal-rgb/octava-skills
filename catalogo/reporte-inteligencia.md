@@ -4,7 +4,7 @@
 
 > Seis competidores, ocho métricas y tres acciones para esta semana. Con la cita y la fecha de cada cosa, para que puedas comprobarlo.
 
-**Precio:** 49 €
+**Precio:** 24 €
 
 ## Qué hace
 

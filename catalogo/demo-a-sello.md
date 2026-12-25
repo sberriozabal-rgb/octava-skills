@@ -4,7 +4,7 @@
 
 > El canal que pide cada sello, la frase que lo distingue de los otros cien envíos, y la fecha correcta para que Beatport y Spotify lleguen a tiempo.
 
-**Precio:** 49 € · en CABINA COMPLETA 249 €
+**Precio:** 19 € · en CABINA COMPLETA 59 €
 
 ## Qué hace
 

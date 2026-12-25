@@ -4,7 +4,7 @@
 
 > Tablero de decisión, documento con la evidencia y lámina: cada cifra con su fuente, y los huecos dichos antes de que pregunten.
 
-**Precio:** 49 €
+**Precio:** 29 €
 
 ## Qué hace
 

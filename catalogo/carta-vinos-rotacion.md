@@ -4,7 +4,7 @@
 
 > A cuánto vender cada botella y cada copa, y cuánto dinero tienes parado en referencias que nadie pide.
 
-**Precio:** 49 €
+**Precio:** 24 €
 
 ## Qué hace
 

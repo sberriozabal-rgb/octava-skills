@@ -4,7 +4,7 @@
 
 > Cuánto te cuestan las mesas que no se presentan, qué protocolo aguanta tu local y los mensajes ya escritos.
 
-**Precio:** 49 €
+**Precio:** 24 €
 
 ## Qué hace
 

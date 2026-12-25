@@ -5,7 +5,7 @@
 > Escribes los números de tu semana y el tablero te dice qué está en banda, qué vigilar y cuánto
 > vale en pesos un punto de prime cost en tu casa.
 
-**Precio:** 49 € · pago único
+**Precio:** 29 € · pago único
 
 **Míralo antes de comprar:** [el tablero con el restaurante de referencia del libro](https://sberriozabal-rgb.github.io/octava-skills/tablero/).
 Es el mismo tablero que te llevas; lo que falta en la demostración es el Excel para meter tus

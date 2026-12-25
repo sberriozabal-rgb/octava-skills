@@ -4,7 +4,7 @@
 
 > A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga.
 
-**Precio:** 79 €
+**Precio:** 39 €
 
 ## Qué hace
 

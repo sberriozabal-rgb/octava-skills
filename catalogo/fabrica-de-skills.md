@@ -4,7 +4,7 @@
 
 > De una tarea que repites a una skill instalable y revisada: crear, afinar el disparo, auditar, localizar y empaquetar.
 
-**Precio:** 99 €
+**Precio:** 49 €
 
 ## Qué hace
 
