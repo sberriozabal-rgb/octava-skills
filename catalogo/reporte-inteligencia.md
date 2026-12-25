@@ -41,7 +41,7 @@ Quien dirige marca, operación o el negocio entero en un local o cadena pequeña
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/reporte-inteligencia>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Reporte%20semanal%20de%20inteligencia%20competitiva.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
 
 ## Licencia
 

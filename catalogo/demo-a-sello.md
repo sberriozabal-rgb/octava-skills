@@ -41,7 +41,7 @@ Productor o DJ que manda demos **sin manager**, con al menos un track terminado 
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/demo-a-sello>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Demo%20a%20sello.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
 
 ## Licencia
 
