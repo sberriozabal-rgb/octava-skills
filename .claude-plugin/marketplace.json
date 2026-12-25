@@ -4,25 +4,27 @@
     "name": "Sergio Berriozábal Serrano"
   },
   "metadata": {
-    "description": "Skills de oficio para Claude: hostelería, cabina de DJ y B2B. Una abierta e instalable desde aquí; el resto, con ficha y precio en el catálogo.",
-    "version": "1.0.0"
+    "description": "Skills de oficio para Claude: IA y contenido, hostelería, cabina de DJ y B2B. Dos gratuitas e instalables desde aquí; el resto, con ficha y precio en el catálogo.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "octava-abiertas",
       "source": "./plugins/octava-abiertas",
-      "description": "Skills abiertas de hostelería: checklist de apertura, cambio y cierre de turno con responsable, momento y criterio de hecho, más el parte de incidencias.",
-      "version": "1.0.1",
+      "description": "Dos skills gratuitas: notas sueltas a resumen de una página, y checklist de apertura, cambio y cierre de turno para hostelería.",
+      "version": "1.1.0",
       "author": {
         "name": "Sergio Berriozábal Serrano"
       },
-      "license": "Propietaria: uso permitido, redistribución prohibida.",
+      "license": "Uso libre con atribución; prohibida la reventa. Ver LICENSE.txt de cada skill.",
       "keywords": [
         "hosteleria",
         "restaurante",
         "checklist",
         "turno",
-        "claude-skills"
+        "claude-skills",
+        "resumen",
+        "notas"
       ],
       "category": "productivity"
     }

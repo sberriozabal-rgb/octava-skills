@@ -4,7 +4,7 @@
 
 > Sabes en qué franjas pagas plantilla sin venta y en cuáles pierdes venta por falta de mano.
 
-**Precio:** 199 € suelta · o en la Instalación Completa
+**Precio:** 9 € suelta · o en la Instalación Completa
 
 ## Qué hace
 
@@ -29,7 +29,7 @@ Dueño o encargado de restaurante independiente de 1-3 locales, ES/MX. Decide el
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/productividad-personal-turno>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/productividad-personal-turno>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

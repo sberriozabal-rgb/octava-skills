@@ -4,7 +4,7 @@
 
 > Qué tengo, qué hay que comprar, qué está en una versión que no sirve y qué me han pedido que no ponga. Con el documento para el cliente ya escrito.
 
-**Precio:** 49 € · en CABINA EVENTOS 99 € · en CABINA COMPLETA 249 €
+**Precio:** 7 € · en CABINA EVENTOS 10 € · en CABINA COMPLETA 19 €
 
 ## Qué hace
 
@@ -42,7 +42,7 @@ DJ móvil de bodas, corporativos y eventos privados que recibe listas de peticio
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/peticiones-a-repertorio>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/peticiones-a-repertorio>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

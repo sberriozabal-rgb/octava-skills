@@ -4,7 +4,7 @@
 
 > Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido.
 
-**Precio:** 49 € · PACK CONTEXTO 89 € con el respaldo
+**Precio:** 7 € · PACK CONTEXTO 10 € con el respaldo
 
 ## Qué hace
 
@@ -40,7 +40,7 @@ Quien dirige un proyecto con **carpeta acumulada y desordenada** —consultor, d
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/universal-compilador-contexto>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/universal-compilador-contexto>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

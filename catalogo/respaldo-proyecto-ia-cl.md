@@ -4,7 +4,7 @@
 
 > Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada.
 
-**Precio:** 49 € · PACK CONTEXTO 89 € con el compilador
+**Precio:** 7 € · PACK CONTEXTO 10 € con el compilador
 
 ## Qué hace
 
@@ -41,7 +41,7 @@ Quien administra un Proyecto de Claude con **contenido que le costaría rehacer*
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/respaldo-proyecto-ia-cl>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/respaldo-proyecto-ia-cl>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

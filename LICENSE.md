@@ -8,12 +8,12 @@ Las fichas de catálogo (`catalogo/`), el `README.md` y los ficheros del marketp
 leerse y enlazarse libremente. No pueden copiarse para ofrecer los productos descritos como
 propios.
 
-## La skill abierta (`plugins/octava-abiertas/skills/apertura-cierre-turno`)
+## Las skills gratuitas (`plugins/octava-abiertas/skills/`)
 
-Se distribuye para uso personal y comercial en la actividad propia de quien la instala, sin
-límite de ejecuciones. Queda prohibida su redistribución, reventa, sublicencia o inclusión en
-otro catálogo sin autorización escrita del titular. Condiciones completas en el `LICENSE.txt`
-de la carpeta. Se entrega tal cual, sin garantía.
+Uso libre con atribución, también comercial: puedes usarlas y adaptarlas para tu actividad, y
+compartir el paquete sin modificar y gratis. Queda prohibido venderlas, solas o dentro de otro
+producto. Condiciones completas en el `LICENSE.txt` de cada carpeta. Se entregan tal cual, sin
+garantía.
 
 ## Las skills de pago
 

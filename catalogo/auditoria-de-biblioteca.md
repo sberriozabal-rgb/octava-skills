@@ -4,7 +4,7 @@
 
 > Te digo qué tracks te van a fallar en el próximo bolo, y en qué orden arreglarlos.
 
-**Precio:** 49 € · en CABINA CORE 149 € · en CABINA COMPLETA 249 €
+**Precio:** 7 € · en CABINA CORE 14 € · en CABINA COMPLETA 19 €
 
 ## Qué hace
 
@@ -44,7 +44,7 @@ DJ de club, móvil o residente con biblioteca de más de ~3.000 tracks acumulada
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/auditoria-de-biblioteca>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/auditoria-de-biblioteca>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

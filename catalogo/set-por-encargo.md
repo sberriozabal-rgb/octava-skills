@@ -4,7 +4,7 @@
 
 > Te cambian el slot a las siete de la tarde y a las ocho tienes el set reordenado, con el por qué de cada transición.
 
-**Precio:** 49 € · en CABINA CORE 149 € · en CABINA COMPLETA 249 €
+**Precio:** 7 € · en CABINA CORE 14 € · en CABINA COMPLETA 19 €
 
 ## Qué hace
 
@@ -41,7 +41,7 @@ DJ de club, residente, móvil o de eventos que prepara sets para slots concretos
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/set-por-encargo>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/set-por-encargo>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 

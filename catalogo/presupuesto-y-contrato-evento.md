@@ -4,7 +4,7 @@
 
 > Las seis cláusulas que se pagan cuando faltan, y el presupuesto desglosado para que negociar no sea bajar el margen.
 
-**Precio:** 49 € · en CABINA EVENTOS 99 € · en CABINA COMPLETA 249 €
+**Precio:** 7 € · en CABINA EVENTOS 10 € · en CABINA COMPLETA 19 €
 
 ## Qué hace
 
@@ -41,7 +41,7 @@ DJ móvil y de eventos que cierra condiciones por su cuenta, sin manager ni agen
 
 ## Cómo se compra
 
-**Pago único, descarga inmediata:** <https://cabina.gumroad.com/l/presupuesto-y-contrato-evento>. Si el enlace aún no responde, la tienda está en alta: abre un *issue* en este repositorio con el nombre del producto.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/presupuesto-y-contrato-evento>. Si el enlace fallara, abre un *issue* en este repositorio con el nombre del producto.
 
 ## Licencia
 
