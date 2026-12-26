@@ -4,7 +4,7 @@
 
 > Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada.
 
-**Precio:** 49 € · PACK CONTEXTO 89 € con el compilador
+**Precio:** 10 $ dentro de PACK CONTEXTO (respaldo + compilador)
 
 ## Qué hace
 
@@ -41,7 +41,7 @@ Quien administra un Proyecto de Claude con **contenido que le costaría rehacer*
 
 ## Cómo se compra
 
-Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Respaldo%20cifrado%20de%20proyecto%20de%20IA.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/pack-contexto>. Se vende dentro de PACK CONTEXTO, 10 $.
 
 ## Licencia
 
