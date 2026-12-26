@@ -4,7 +4,7 @@
 
 > Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido.
 
-**Precio:** 49 € · PACK CONTEXTO 89 € con el respaldo
+**Precio:** 10 $ dentro de PACK CONTEXTO (respaldo + compilador)
 
 ## Qué hace
 
@@ -40,7 +40,7 @@ Quien dirige un proyecto con **carpeta acumulada y desordenada** —consultor, d
 
 ## Cómo se compra
 
-Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Compilador%20de%20contexto%20de%20proyecto.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/pack-contexto>. Se vende dentro de PACK CONTEXTO, 10 $.
 
 ## Licencia
 

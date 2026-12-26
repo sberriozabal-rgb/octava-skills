@@ -4,7 +4,7 @@
 
 > Qué tengo, qué hay que comprar, qué está en una versión que no sirve y qué me han pedido que no ponga. Con el documento para el cliente ya escrito.
 
-**Precio:** 49 € · en CABINA EVENTOS 99 € · en CABINA COMPLETA 249 €
+**Precio:** 19 $ dentro de CABINA COMPLETA (las seis skills de CABINA)
 
 ## Qué hace
 
@@ -42,7 +42,7 @@ DJ móvil de bodas, corporativos y eventos privados que recibe listas de peticio
 
 ## Cómo se compra
 
-Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Peticiones%20a%20repertorio.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/cabina-completa>. Se vende dentro de CABINA COMPLETA, 19 $.
 
 ## Licencia
 

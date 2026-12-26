@@ -4,7 +4,7 @@
 
 > Las seis cláusulas que se pagan cuando faltan, y el presupuesto desglosado para que negociar no sea bajar el margen.
 
-**Precio:** 49 € · en CABINA EVENTOS 99 € · en CABINA COMPLETA 249 €
+**Precio:** 19 $ dentro de CABINA COMPLETA (las seis skills de CABINA)
 
 ## Qué hace
 
@@ -41,7 +41,7 @@ DJ móvil y de eventos que cierra condiciones por su cuenta, sin manager ni agen
 
 ## Cómo se compra
 
-Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Presupuesto%20y%20contrato%20de%20evento.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/cabina-completa>. Se vende dentro de CABINA COMPLETA, 19 $.
 
 ## Licencia
 

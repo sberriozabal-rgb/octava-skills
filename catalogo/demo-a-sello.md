@@ -4,7 +4,7 @@
 
 > El canal que pide cada sello, la frase que lo distingue de los otros cien envíos, y la fecha correcta para que Beatport y Spotify lleguen a tiempo.
 
-**Precio:** 49 € · en CABINA COMPLETA 249 €
+**Precio:** 19 $ dentro de CABINA COMPLETA (las seis skills de CABINA)
 
 ## Qué hace
 
@@ -41,7 +41,7 @@ Productor o DJ que manda demos **sin manager**, con al menos un track terminado 
 
 ## Cómo se compra
 
-Escribe por WhatsApp al +52 984 187 8284 ([abrir la conversación](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Demo%20a%20sello.)) con el nombre del producto; te contesto con la forma de pago y el archivo.
+**Pago único, descarga inmediata:** <https://sberriozabal.gumroad.com/l/cabina-completa>. Se vende dentro de CABINA COMPLETA, 19 $.
 
 ## Licencia
 

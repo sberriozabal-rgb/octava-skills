@@ -1,6 +1,6 @@
 # Skills para Claude · catálogo de Sergio Berriozábal Serrano
 
-Diecisiete skills de oficio para **Claude Code** y cualquier cliente del estándar abierto
+Skills de oficio para **Claude Code** y cualquier cliente del estándar abierto
 [Agent Skills](https://agentskills.io/specification). Cada una hace una cosa concreta con tus
 propios datos, dice qué no hace, y se instala copiando una carpeta. Hostelería, cabina de DJ y
 B2B. **Una es gratis y se instala desde aquí; las demás se compran.**
@@ -26,6 +26,7 @@ no-show. Lo que se compra es el Excel de doce hojas para meter los tuyos.
 | Producto | Qué hace | Precio |
 |---|---|---|
 | [Kit de operación](catalogo/kit-de-operacion.md) | Escribes los números de tu semana y el tablero te dice qué está en banda, qué vigilar y cuánto vale en pesos un punto de prime cost en tu casa. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20el%20Kit%20de%20operaci%C3%B3n.) |
+| Control del local · 4 skills | Inventario y mermas, cierre de caja y descuadres, no-shows con los mensajes de WhatsApp escritos, y carta de vinos con rotación de bodega. | 17 $ · [comprar](https://sberriozabal.gumroad.com/l/pack-control-local) |
 
 ## Hostelería · instalación presencial
 
@@ -51,33 +52,42 @@ exports de rekordbox o Serato; no tocan tu biblioteca.
 
 | Paquete | Contenido | Precio |
 |---|---|---|
-| **CABINA COMPLETA** | las seis | **249 €** · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20CABINA%20COMPLETA.) |
-| CABINA CORE | auditoría + parte de bolo + set por encargo | 149 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20CABINA%20CORE.) |
-| CABINA EVENTOS | peticiones a repertorio + presupuesto y contrato | 99 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20CABINA%20EVENTOS.) |
-| Cualquiera suelta | una skill | 49 € |
+| **CABINA COMPLETA** | las seis | **19 $** · [comprar](https://sberriozabal.gumroad.com/l/cabina-completa) |
 
-| Skill | Qué hace | Precio suelta |
+| Skill | Qué hace | Dónde se compra |
 |---|---|---|
-| [Auditoría de biblioteca](catalogo/auditoria-de-biblioteca.md) | Te digo qué tracks te van a fallar en el próximo bolo, y en qué orden arreglarlos. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Auditor%C3%ADa%20de%20biblioteca.) |
-| [Demo a sello](catalogo/demo-a-sello.md) | El canal que pide cada sello, la frase que lo distingue de los otros cien envíos, y la fecha correcta para que Beatport y Spotify lleguen a tiempo. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Demo%20a%20sello.) |
-| [Peticiones a repertorio](catalogo/peticiones-a-repertorio.md) | Qué tengo, qué hay que comprar, qué está en una versión que no sirve y qué me han pedido que no ponga. Con el documento para el cliente ya escrito. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Peticiones%20a%20repertorio.) |
-| [Parte de bolo](catalogo/postmortem-de-bolo.md) | Qué se cortó pronto, qué se sostuvo y dónde saltó el tempo. Con la hora exacta, no con lo que recuerdes. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Parte%20de%20bolo.) |
-| [Presupuesto y contrato de evento](catalogo/presupuesto-y-contrato-evento.md) | Las seis cláusulas que se pagan cuando faltan, y el presupuesto desglosado para que negociar no sea bajar el margen. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Presupuesto%20y%20contrato%20de%20evento.) |
-| [Set por encargo](catalogo/set-por-encargo.md) | Te cambian el slot a las siete de la tarde y a las ocho tienes el set reordenado, con el por qué de cada transición. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Set%20por%20encargo.) |
+| [Auditoría de biblioteca](catalogo/auditoria-de-biblioteca.md) | Te digo qué tracks te van a fallar en el próximo bolo, y en qué orden arreglarlos. | en CABINA COMPLETA · [19 $](https://sberriozabal.gumroad.com/l/cabina-completa) |
+| [Demo a sello](catalogo/demo-a-sello.md) | El canal que pide cada sello, la frase que lo distingue de los otros cien envíos, y la fecha correcta para que Beatport y Spotify lleguen a tiempo. | en CABINA COMPLETA · [19 $](https://sberriozabal.gumroad.com/l/cabina-completa) |
+| [Peticiones a repertorio](catalogo/peticiones-a-repertorio.md) | Qué tengo, qué hay que comprar, qué está en una versión que no sirve y qué me han pedido que no ponga. Con el documento para el cliente ya escrito. | en CABINA COMPLETA · [19 $](https://sberriozabal.gumroad.com/l/cabina-completa) |
+| [Parte de bolo](catalogo/postmortem-de-bolo.md) | Qué se cortó pronto, qué se sostuvo y dónde saltó el tempo. Con la hora exacta, no con lo que recuerdes. | en CABINA COMPLETA · [19 $](https://sberriozabal.gumroad.com/l/cabina-completa) |
+| [Presupuesto y contrato de evento](catalogo/presupuesto-y-contrato-evento.md) | Las seis cláusulas que se pagan cuando faltan, y el presupuesto desglosado para que negociar no sea bajar el margen. | en CABINA COMPLETA · [19 $](https://sberriozabal.gumroad.com/l/cabina-completa) |
+| [Set por encargo](catalogo/set-por-encargo.md) | Te cambian el slot a las siete de la tarde y a las ocho tienes el set reordenado, con el por qué de cada transición. | en CABINA COMPLETA · [19 $](https://sberriozabal.gumroad.com/l/cabina-completa) |
 ## B2B · cualquier sector
 
 | Skill | Qué hace | Precio |
 |---|---|---|
-| [Plan de cobro de cartera vencida](catalogo/cobro-cartera-vencida.md) | A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga. | 9 € · [comprar](https://sberriozabal.gumroad.com/l/cobro-cartera-vencida) |
+| [Plan de cobro de cartera vencida](catalogo/cobro-cartera-vencida.md) | A quién reclamar primero, qué escribirle exactamente, y en qué fecha subes el tono si no paga. | 9 $ · [comprar](https://sberriozabal.gumroad.com/l/cobro-cartera-vencida) |
 | [Reporte semanal de inteligencia competitiva](catalogo/reporte-inteligencia.md) | Seis competidores, ocho métricas y tres acciones para esta semana. Con la cita y la fecha de cada cosa, para que puedas comprobarlo. | 49 € · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Reporte%20semanal%20de%20inteligencia%20competitiva.) |
-| [Respaldo cifrado de proyecto de IA](catalogo/respaldo-proyecto-ia-cl.md) | Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada. | 49 € · PACK CONTEXTO 89 € con el compilador · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Respaldo%20cifrado%20de%20proyecto%20de%20IA.) |
-| [Compilador de contexto de proyecto](catalogo/universal-compilador-contexto.md) | Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido. | 49 € · PACK CONTEXTO 89 € con el respaldo · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20la%20skill%20Compilador%20de%20contexto%20de%20proyecto.) |
-**PACK CONTEXTO 89 €** · [comprar](https://wa.me/529841878284?text=Hola%2C%20quiero%20comprar%20el%20PACK%20CONTEXTO.): respaldo + compilador, la misma cadena en dos mitades.
+| [Respaldo cifrado de proyecto de IA](catalogo/respaldo-proyecto-ia-cl.md) | Te llevas tu proyecto entero cifrado, con el guion para rehacerlo y la lista de lo que no cabía. Probado en frío antes de que borres nada. | en PACK CONTEXTO · [10 $](https://sberriozabal.gumroad.com/l/pack-contexto) |
+| [Compilador de contexto de proyecto](catalogo/universal-compilador-contexto.md) | Todo lo que hay en tu carpeta, ordenado por temas, con la versión vigente marcada y la lista de lo que aún no has decidido. | en PACK CONTEXTO · [10 $](https://sberriozabal.gumroad.com/l/pack-contexto) |
+**PACK CONTEXTO 10 $** · [comprar](https://sberriozabal.gumroad.com/l/pack-contexto): respaldo + compilador, la misma cadena en dos mitades.
+
+## Para tu trabajo con Claude
+
+| Producto | Qué hace | Precio |
+|---|---|---|
+| Fábrica de skills · 8 skills | Convierte una tarea que repites en una skill que carga, se activa cuando toca y se puede entregar. | 17 $ · [comprar](https://sberriozabal.gumroad.com/l/fabrica-de-skills) |
+| Project Maker Magic · plugin | Te entrevista, investiga tu mercado y deja el proyecto montado: carpetas, plan, riesgos y propuesta. | 17 $ · [comprar](https://sberriozabal.gumroad.com/l/project-maker-magic) |
+| Informe ejecutivo verificado | Investiga y entrega tres piezas para la reunión: tablero, documento con la evidencia y lámina. | 9 $ · [comprar](https://sberriozabal.gumroad.com/l/informe-ejecutivo-verificado) |
+| De PDF a audiolibro | Prepara el guion de grabación de tu libro, limpia cada capítulo y te dice qué frases repetir. | 9 $ · [comprar](https://sberriozabal.gumroad.com/l/pdf-a-audiolibro) |
+| Escritura verificada | Artículos, perfiles y discursos con cada dato atado a su fuente y lo dudoso marcado. | 7 $ · [comprar](https://sberriozabal.gumroad.com/l/escritura-verificada) |
+| Prompt Creator · 2 skills, es / en | Escribe prompts que otra persona puede usar sin ti delante, con nota sobre 20 y la lista de lo que falta. | 7 $ · [comprar](https://sberriozabal.gumroad.com/l/prompt-creator) |
 
 ## Cómo se compra
 
-El plan de cobro se compra en Gumroad, <https://sberriozabal.gumroad.com>, con descarga inmediata.
-El resto se pide por WhatsApp (+52 984 187 8284) desde el enlace de cada ficha, o
+Lo que tiene precio en dólares se compra en Gumroad, <https://sberriozabal.gumroad.com>, con descarga
+inmediata. **Hasta el 6 de enero, 20 % en toda la tienda con el código `LANZAMIENTO20`.**
+Lo que está en euros se pide por WhatsApp (+52 984 187 8284) desde el enlace de cada ficha, o
 [aquí](../../issues/new?template=comprar.yml).
 Las instalaciones de hostelería se contratan con [este formulario](../../issues/new?template=instalacion.yml).
 
