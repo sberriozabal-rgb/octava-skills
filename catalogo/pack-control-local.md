@@ -4,7 +4,7 @@
 
 > Inventario, caja, reservas y bodega: cuatro cuentas que casi nadie hace en frío, con la cifra en tu moneda y qué comprobar primero.
 
-**Precio:** 17 €
+**Precio:** 17 USD
 
 ## Qué hace
 

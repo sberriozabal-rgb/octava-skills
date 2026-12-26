@@ -4,7 +4,7 @@
 
 > Qué tengo, qué hay que comprar, qué está en una versión que no sirve y qué me han pedido que no ponga. Con el documento para el cliente ya escrito.
 
-**Precio:** 7 € · en CABINA EVENTOS 10 € · en CABINA COMPLETA 19 €
+**Precio:** 7 USD · en CABINA EVENTOS 10 USD · en CABINA COMPLETA 19 USD
 
 ## Qué hace
 
